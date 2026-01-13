@@ -1,2 +1,2 @@
 # Portofolio-R-becca-AKPLOGAN
-Projet de présentation pas totalement fonctionnelle mais pour pratiquer les acquis
+Projet de présentation pas totalement fonctionnel mais pour pratiquer les acquis
